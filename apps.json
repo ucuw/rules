@@ -283,6 +283,31 @@
       "minOSVersion": "26.0"
     },
     {
+      "name": "Reloc",
+      "bundleIdentifier": "dev.reloc.ios",
+      "developerName": "ucuw",
+      "subtitle": "iPhone 与 iPad 本机虚拟外设定位模拟工具",
+      "localizedDescription": "Reloc 的官方 GitHub Release 安装包。",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-11-30",
+          "localizedDescription": "",
+          "downloadURL": "https://github.com/ucuw/Reloc/releases/download/v1.0.7/Reloc_1.0.7.ipa",
+          "size": 4749498,
+          "buildVersion": "8",
+          "minOSVersion": "16.0"
+        }
+      ],
+      "version": "1.0.7",
+      "versionDate": "2026-11-30T08:41:02Z",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/ucuw/Reloc/releases/download/v1.0.7/Reloc_1.0.7.ipa",
+      "size": 4749498,
+      "iconURL": "https://raw.githubusercontent.com/ucuw/Reloc/main/docs/icon.png",
+      "minOSVersion": "16.0"
+    },
+    {
       "name": "Andarium",
       "bundleIdentifier": "com.imxieyi.andarium",
       "developerName": "imxieyi",
@@ -742,6 +767,56 @@
       "size": 27322877,
       "iconURL": "https://raw.githubusercontent.com/Rone89/cilicili/main/bili/Assets.xcassets/AppIcon.appiconset/cilicili-icon.png",
       "minOSVersion": "26.1"
+    },
+    {
+      "name": "AltLoad",
+      "bundleIdentifier": "com.mirazbakis.altload",
+      "developerName": "mirazbakis",
+      "subtitle": "在设备上直接安装 AltStore 与 SideStore",
+      "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-11-30",
+          "localizedDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+          "size": 13689198,
+          "buildVersion": "17",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "2.0.0",
+      "versionDate": "2026-11-30T08:15:15Z",
+      "versionDescription": "## AltLoad 2.0.0\n\nSideStore signs in again, AltLoad works with Shortcuts, and certificates are reused instead of revoked.\n\n### New\n- **Shortcuts.** 31 actions to refresh and install apps, set the location or play a route, check LocalDevVPN, place pairing files, fix SideStore's sign-in and more.\n- **Use SideStore's certificate.** When an Apple ID has no certificate left, AltLoad can sign with SideStore's instead of revoking it. For AltStore or another app, import its .p12 in Tools › Certificates.\n- **Increased Memory Limit** is added to IPAs you bring yourself. If Apple refuses it, the app is signed without it.\n- **Sources from .json files**, and `altload://source?url=…` links.\n- **Links** that open AltLoad's tools, such as `altload://pair` and `altload://certificates`.\n- **Routes from KML, GeoJSON, CSV and text files.**\n- **Turkish**, and a language picker in Settings.\n- **Developer Mode.** Settings shows whether it's on, and can show its switch in iOS Settings or turn it on.\n- **Report a Problem** opens the GitHub form with your versions and the error filled in, and copies the log.\n- **Release Notes** in About.\n\n### Changed\n- **Network Extensions** is marked as needing a paid developer account.\n- **The simulated location** stays while AltLoad is in the background.\n- **License 6.0**, with clearer sections.\n\n### Fixed\n- **SideStore's 503 at sign-in.** AltLoad gives SideStore settings Apple accepts when it installs it. For one you already have, use Tools › Pairing Files › Place › Fix SideStore Sign-In.\n- **Pairing port.** When the known ports refuse the connection, AltLoad asks for the advertised one again before giving up.",
+      "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
+      "size": 13689198,
+      "iconURL": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png",
+      "minOSVersion": "17.4"
+    },
+    {
+      "name": "SideInstaller",
+      "bundleIdentifier": "com.frizzlem.sideinstaller",
+      "developerName": "FrizzleM",
+      "subtitle": "在设备上直接安装 SideStore（iOS 27）",
+      "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2026-11-30",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+          "size": 11989802,
+          "buildVersion": "1",
+          "minOSVersion": "17.4"
+        }
+      ],
+      "version": "2.4.0",
+      "versionDate": "2026-11-30T22:11:26Z",
+      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+      "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
+      "size": 11989802,
+      "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
+      "minOSVersion": "17.4"
     }
   ],
   "news": []
