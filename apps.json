@@ -1,7 +1,7 @@
 {
-  "name": "IPA",
-  "identifier": "com.ucuw.rules.source",
-  "subtitle": "整合GitHub 项目的 iOS IPA 应用",
+  "name": "ucuw IPA 聚合源",
+  "identifier": "com.ucuw.livecontainer.source",
+  "subtitle": "整合 10 个 GitHub 项目的 iOS IPA 应用",
   "description": "由 ucuw/rules 自动聚合指定 GitHub 项目的官方 AltStore 源与最新 Release IPA。IPA 文件仍由原作者 GitHub Releases 托管；源每 6 小时自动检查更新。",
   "website": "https://github.com/ucuw/rules",
   "apps": [
@@ -262,23 +262,23 @@
       "bundleIdentifier": "mumu.pduola.WQManager",
       "developerName": "hseons",
       "subtitle": "iOS 应用数据备份、还原与缓存清理工具",
-      "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
+      "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
       "versions": [
         {
-          "version": "0.6.1",
-          "date": "2026-11-29",
-          "localizedDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
-          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-          "size": 1057835,
-          "buildVersion": "7",
+          "version": "0.6.2",
+          "date": "2026-12-01",
+          "localizedDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
+          "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+          "size": 1137838,
+          "buildVersion": "8",
           "minOSVersion": "26.0"
         }
       ],
-      "version": "0.6.1",
-      "versionDate": "2026-11-29T05:25:27Z",
-      "versionDescription": "**共享容器列出全部 App Group**\n\n- 列出本机所有 App Group 容器，每个带真实标识符与大小。\n- 任意可读的容器都能清理：别人的容器会先提示可能被共用，文件进回收站，随时还原。\n- 长按单个文件或文件夹可直接移到回收站。\n\n**安装**\n\n扩展与 App 容器数量在第二次启动后出现（首次启动为索引）。签名里保留 App Group 后重新安装即可。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.1.ipa` | 0.6.1 (build 7)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.1.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.1-dSYM.zip` | 调试符号 |\n\n```\n4af68eb34c3a7c268457bf8bc96c71f2f9738252d7eac56943b7ba28c08a186b  WQManager-0.6.1.ipa\n```",
-      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.1/WQManager-0.6.1.ipa",
-      "size": 1057835,
+      "version": "0.6.2",
+      "versionDate": "2026-12-01T15:15:00Z",
+      "versionDescription": "**恢复工作台、Wi‑Fi 分享与换机迁移**\n\n- 恢复工作台：应用 → 某个 App → 恢复工作台，按时间倒序列出它的备份。先校验备份，再逐目录列出恢复后会新增、替换、清空的内容。备份页也能进入，那份看不到与当前数据的差异。\n- Wi‑Fi 分享：找回文件 → 选一个文件版本 → Wi‑Fi 分享，同网段设备用浏览器下载。15 分钟到期，离开页面就停。\n- Wi‑Fi 迁移：备份 → Wi‑Fi 迁移，整份备份打包成迁移包并给出迁移码。新机扫码、从照片识别或粘贴，核对 SHA‑256 后进恢复预检。\n- 接收页新增「从照片识别迁移码」：选截图或照片就能读，只认二维码，只接受通过校验的迁移码。\n- 修复检查更新把 0.6.1 判成有新版（WQMReleaseVersion 停在 0.5.0）。\n\n**安装**\n\nldid 签名，需重签并保留 App Group `group.mumu.wqmanager`（App 与分享扩展都要）。构建号 8，高于 0.6.1 的 7，覆盖安装是升级。\n\n| 文件 | 说明 |\n| --- | --- |\n| `WQManager-0.6.2.ipa` | 0.6.2 (build 8)，ldid 签名，`mumu.pduola.WQManager` |\n| `WQManager-0.6.2.ipa.sha256` | SHA-256 |\n| `WQManager-0.6.2-dSYM.zip` | 调试符号 |\n\n```\n170a804d86cb8d79328a4c8bc131f4e70725365b60ad3adef27bafff328bf5c6  WQManager-0.6.2.ipa\n```",
+      "downloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
+      "size": 1137838,
       "iconURL": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png",
       "minOSVersion": "26.0"
     },
@@ -290,6 +290,15 @@
       "localizedDescription": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal.\n\nIt needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
       "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
       "versions": [
+        {
+          "version": "1.2",
+          "buildVersion": "19",
+          "date": "2026-12-01",
+          "localizedDescription": "New: Android fills the whole screen by default, with a Screen area choice on Home. Music and podcasts keep playing after you leave Andarium, and Picture in Picture keeps Android in a small window. JIT turns on by itself when StikDebug attaches, with a Turn on JIT control on Home. Send feedback by email from the Info menu. Side keys that fade when idle, safe mode and a Magisk app reinstall with root on, ADB over network from a terminal app on the device, and a warning when the installation lacks the Increased Memory Limit capability.\n\nFixed: Android failing to start on some devices with iOS 26, some 32-bit apps closing as soon as they open, Android losing the location while the device stays still. Android also starts faster.",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
+          "size": 1269242800,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.1",
           "buildVersion": "16",
