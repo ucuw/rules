@@ -152,10 +152,10 @@ def main():
         if bundle and bundle not in unique:
             unique[bundle] = app
     result = {
-        "name": "ucuw IPA 聚合源",
-        "identifier": "com.ucuw.livecontainer.source",
-        "subtitle": "整合 10 个 GitHub 项目的 iOS IPA 应用",
-        "description": "由 ucuw/rules 自动聚合指定 GitHub 项目的官方 AltStore 源与最新 Release IPA。IPA 文件仍由原作者 GitHub Releases 托管；源每 6 小时自动检查更新。",
+        "name": "ucuw IPA ",
+        "identifier": "com.ucuw.app.source",
+        "subtitle": "整合 GitHub 项目的 iOS IPA 应用",
+        "description": "由 ucuw/rules 自动聚合指定 GitHub 项目的官方最新 Release IPA。IPA 文件仍由原作者 GitHub Releases 托管；源每 6 小时自动检查更新。",
         "website": "https://github.com/ucuw/rules",
         "apps": list(unique.values()),
         "news": [],
