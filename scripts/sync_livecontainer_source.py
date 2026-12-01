@@ -19,12 +19,14 @@ REPOS = [
     {"repo": "Kianuni/Erosion-CN", "source": "apps.json"},
     {"repo": "mengangs/ipadn", "source": "altstore-source.json"},
     {"repo": "hseons/WQManager", "icon": "https://raw.githubusercontent.com/hseons/WQManager/main/docs/images/icon.png", "subtitle": "iOS 应用数据备份、还原与缓存清理工具", "minOS": "26.0"},
-    {"repo": "Reukix/Reloc", "icon": "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png", "subtitle": "iPhone 与 iPad 本机虚拟外设定位模拟工具", "minOS": "17.0"},
+    {"repo": "ucuw/Reloc", "icon": "https://raw.githubusercontent.com/ucuw/Reloc/main/docs/icon.png", "subtitle": "iPhone 与 iPad 本机虚拟外设定位模拟工具", "minOS": "16.0"},
     {"repo": "imxieyi/Kernarium", "source": "sideload/source.json"},
     {"repo": "kolbicz/WQFiles", "source": "source.json"},
     {"repo": "maow318/seekly-open", "icon": "https://raw.githubusercontent.com/ucuw/rules/main/assets/seekly-icon.png?v=2", "subtitle": "NodeSeek 社区第三方 iOS 客户端", "minOS": "16.0"},
     {"repo": "Kianuni/Camlo", "source": "apps.json"},
     {"repo": "Rone89/cilicili", "icon": "https://raw.githubusercontent.com/Rone89/cilicili/main/bili/Assets.xcassets/AppIcon.appiconset/cilicili-icon.png", "subtitle": "第三方哔哩哔哩 iOS 客户端", "minOS": "26.1"},
+    {"repo": "mirazbakis/AltLoad", "icon": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png", "subtitle": "在设备上直接安装 AltStore 与 SideStore", "minOS": "17.4"},
+    {"repo": "FrizzleM/SideInstaller", "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png", "subtitle": "在设备上直接安装 SideStore（iOS 27）", "minOS": "17.4"},
 ]
 
 def request(url, binary=False):
