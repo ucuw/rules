@@ -11,7 +11,7 @@ import zipfile
 import plistlib
 from datetime import datetime, timezone
 
-OUT = "livecontainer-apps.json"
+OUT = "apps.json"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"
 REPOS = [
