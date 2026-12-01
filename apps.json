@@ -817,6 +817,31 @@
       "size": 11989802,
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
       "minOSVersion": "17.4"
+    },
+    {
+      "name": "Palladium",
+      "bundleIdentifier": "com.tfourj.Palladium",
+      "developerName": "tfourj",
+      "subtitle": "基于 YT-DLP 的 iOS 媒体下载器",
+      "localizedDescription": "<p align=\"center\">\r\n  <img src=\"Palladium/Resources/Assets.xcassets/palladium_dark.imageset/palladium_dark.png\" width=\"150\" alt=\"Palladium icon\"><br>\r\n  <strong>Palladium</strong><br>\r\n  <em>\r\n    iOS Media Downloader based on YT-DLP\r\n  </em>\r\n</p>\r\n\r\n## What's Changed\r\n* Add package index repository url setting by @tfourj in https://github.com/tfourj/Palladium/pull/108\r\n* Clear link field after successful download by @tfourj in https://github.com/tfourj/Palladium/pull/109\r\n* Add option to embed subtitles into video by @tfourj in https://github.com/tfourj/Palladium/pull/110\r\n* Add Mac Arm support (Enable Designed for iPad on Mac) by @tfourj in https://github.com/tfourj/Palladium/pull/112\r\n* Add setting to enable link preview before downloading by @tfourj in https://github.com/tfourj/Palladium/pull/113\r\n* Add setting to choose saved files folder location by @tfourj in https://github.com/tfourj/Palladium/pull/114\r\n* Remove tests that don't catch real breakage by @tfourj in https://github.com/tfourj/Palladium/pull/117\r\n* add download badge table to readme by @tfourj in https://github.com/tfourj/Palladium/pull/118\r\n* Add support for yt-dlp plugins (experimental) by @tfourj in https://github.com/tfourj/Palladium/pull/119\r\n\r\n## Localization\r\n* New Crowdin updates in https://github.com/tfourj/Palladium/pull/120 https://github.com/tfourj/Palladium/pull/121\r\n\r\n\r\n**Full Changelog**: https://github.com/tfourj/Palladium/compare/v1.5.0...v1.5.1",
+      "versions": [
+        {
+          "version": "1.5.1",
+          "date": "2026-11-12",
+          "localizedDescription": "<p align=\"center\">\r\n  <img src=\"Palladium/Resources/Assets.xcassets/palladium_dark.imageset/palladium_dark.png\" width=\"150\" alt=\"Palladium icon\"><br>\r\n  <strong>Palladium</strong><br>\r\n  <em>\r\n    iOS Media Downloader based on YT-DLP\r\n  </em>\r\n</p>\r\n\r\n## What's Changed\r\n* Add package index repository url setting by @tfourj in https://github.com/tfourj/Palladium/pull/108\r\n* Clear link field after successful download by @tfourj in https://github.com/tfourj/Palladium/pull/109\r\n* Add option to embed subtitles into video by @tfourj in https://github.com/tfourj/Palladium/pull/110\r\n* Add Mac Arm support (Enable Designed for iPad on Mac) by @tfourj in https://github.com/tfourj/Palladium/pull/112\r\n* Add setting to enable link preview before downloading by @tfourj in https://github.com/tfourj/Palladium/pull/113\r\n* Add setting to choose saved files folder location by @tfourj in https://github.com/tfourj/Palladium/pull/114\r\n* Remove tests that don't catch real breakage by @tfourj in https://github.com/tfourj/Palladium/pull/117\r\n* add download badge table to readme by @tfourj in https://github.com/tfourj/Palladium/pull/118\r\n* Add support for yt-dlp plugins (experimental) by @tfourj in https://github.com/tfourj/Palladium/pull/119\r\n\r\n## Localization\r\n* New Crowdin updates in https://github.com/tfourj/Palladium/pull/120 https://github.com/tfourj/Palladium/pull/121\r\n\r\n\r\n**Full Changelog**: https://github.com/tfourj/Palladium/compare/v1.5.0...v1.5.1",
+          "downloadURL": "https://github.com/tfourj/Palladium/releases/download/v1.5.1/Palladium-v1.5.1.ipa",
+          "size": 44070414,
+          "buildVersion": "0",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.5.1",
+      "versionDate": "2026-11-12T13:24:02Z",
+      "versionDescription": "<p align=\"center\">\r\n  <img src=\"Palladium/Resources/Assets.xcassets/palladium_dark.imageset/palladium_dark.png\" width=\"150\" alt=\"Palladium icon\"><br>\r\n  <strong>Palladium</strong><br>\r\n  <em>\r\n    iOS Media Downloader based on YT-DLP\r\n  </em>\r\n</p>\r\n\r\n## What's Changed\r\n* Add package index repository url setting by @tfourj in https://github.com/tfourj/Palladium/pull/108\r\n* Clear link field after successful download by @tfourj in https://github.com/tfourj/Palladium/pull/109\r\n* Add option to embed subtitles into video by @tfourj in https://github.com/tfourj/Palladium/pull/110\r\n* Add Mac Arm support (Enable Designed for iPad on Mac) by @tfourj in https://github.com/tfourj/Palladium/pull/112\r\n* Add setting to enable link preview before downloading by @tfourj in https://github.com/tfourj/Palladium/pull/113\r\n* Add setting to choose saved files folder location by @tfourj in https://github.com/tfourj/Palladium/pull/114\r\n* Remove tests that don't catch real breakage by @tfourj in https://github.com/tfourj/Palladium/pull/117\r\n* add download badge table to readme by @tfourj in https://github.com/tfourj/Palladium/pull/118\r\n* Add support for yt-dlp plugins (experimental) by @tfourj in https://github.com/tfourj/Palladium/pull/119\r\n\r\n## Localization\r\n* New Crowdin updates in https://github.com/tfourj/Palladium/pull/120 https://github.com/tfourj/Palladium/pull/121\r\n\r\n\r\n**Full Changelog**: https://github.com/tfourj/Palladium/compare/v1.5.0...v1.5.1",
+      "downloadURL": "https://github.com/tfourj/Palladium/releases/download/v1.5.1/Palladium-v1.5.1.ipa",
+      "size": 44070414,
+      "iconURL": "https://raw.githubusercontent.com/tfourj/Palladium/main/Palladium/Resources/Assets.xcassets/palladium_dark.imageset/palladium_dark.png",
+      "minOSVersion": "17.0"
     }
   ],
   "news": []
