@@ -29,14 +29,12 @@ DOMAIN-SUFFIX,checkip.amazonaws.com
 DOMAIN-SUFFIX,ipip.net
 DOMAIN,stun.miwifi.com
 DOMAIN,stun.hitv.com
-DOMAIN,stun.chat.bilibili.com
 DOMAIN-SUFFIX,999831.xyz
 DOMAIN-SUFFIX,123169.xyz
 DOMAIN-SUFFIX,111666.best
 DOMAIN,cloudflare.com
 DOMAIN-SUFFIX,db-ip.com
 DOMAIN-SUFFIX,maxmind.com
-DOMAIN,api.bilibili.com
 DOMAIN-SUFFIX,pixelscan.net
 DOMAIN-SUFFIX,browserscan.net
 DOMAIN-SUFFIX,ipqualityscore.com
