@@ -15,6 +15,7 @@ OUT = "apps.json"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 API = "https://api.github.com"
 REPOS = [
+    {"repo": "ucuw/Gestalt", "icon": "https://raw.githubusercontent.com/ucuw/Gestalt/main/PreviewIcon.png", "subtitle": "精简版 iOS / iPadOS MobileGestalt 配置工具", "minOS": "26.0"},
     {"repo": "huami1314/GestaltX", "icon": "https://raw.githubusercontent.com/huami1314/GestaltX/main/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png", "subtitle": "MobileGestalt 编辑与设备配置研究工具", "minOS": "26.0"},
     {"repo": "Kianuni/Erosion-CN", "source": "apps.json"},
     {"repo": "mengangs/ipadn", "source": "altstore-source.json"},
