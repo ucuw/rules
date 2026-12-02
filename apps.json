@@ -17,7 +17,7 @@
           "date": "2026-12-01",
           "localizedDescription": "Gestalt v1.0.0 — 首个正式版本。\r\n\r\n- 精简版 MobileGestalt 配置工具（由 Erosion-CN 精简重命名而来）\r\n- 真机生效核验：原机备份、当前配置、MGCopyAnswer 真机值三源对比\r\n- 地区与功能准入：目标地区（美国 / 日本 / 台湾 / 香港 / 新加坡 / 英国 / 德国）、修改模式、监管型号\r\n- 双备份 + 一键恢复（SHA-256 校验）\r\n- 支持 iOS / iPadOS 27.0–27.2.1 与 27.3 beta 1；27.3 beta 2 已封堵 worse_query\r\n\r\n未签名 IPA，需自行签名后通过 AltStore / SideStore / LiveContainer 安装。",
           "downloadURL": "https://github.com/ucuw/Gestalt/releases/download/v1.0.0/Gestalt_v1.0.0.ipa",
-          "size": 1505572,
+          "size": 875662,
           "buildVersion": "1",
           "minOSVersion": "26.0"
         }
@@ -26,7 +26,7 @@
       "versionDate": "2026-12-01T20:08:40Z",
       "versionDescription": "Gestalt v1.0.0 — 首个正式版本。\r\n\r\n- 精简版 MobileGestalt 配置工具（由 Erosion-CN 精简重命名而来）\r\n- 真机生效核验：原机备份、当前配置、MGCopyAnswer 真机值三源对比\r\n- 地区与功能准入：目标地区（美国 / 日本 / 台湾 / 香港 / 新加坡 / 英国 / 德国）、修改模式、监管型号\r\n- 双备份 + 一键恢复（SHA-256 校验）\r\n- 支持 iOS / iPadOS 27.0–27.2.1 与 27.3 beta 1；27.3 beta 2 已封堵 worse_query\r\n\r\n未签名 IPA，需自行签名后通过 AltStore / SideStore / LiveContainer 安装。",
       "downloadURL": "https://github.com/ucuw/Gestalt/releases/download/v1.0.0/Gestalt_v1.0.0.ipa",
-      "size": 1505572,
+      "size": 875662,
       "iconURL": "https://raw.githubusercontent.com/ucuw/Gestalt/main/PreviewIcon.png",
       "minOSVersion": "26.0"
     },
@@ -823,12 +823,12 @@
       "bundleIdentifier": "com.frizzlem.sideinstaller",
       "developerName": "FrizzleM",
       "subtitle": "在设备上直接安装 SideStore（iOS 27）",
-      "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+      "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
       "versions": [
         {
           "version": "2.4.0",
           "date": "2026-11-30",
-          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+          "localizedDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
           "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
           "size": 11989802,
           "buildVersion": "1",
@@ -837,7 +837,7 @@
       ],
       "version": "2.4.0",
       "versionDate": "2026-11-30T22:11:26Z",
-      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## Siboot now uses rootshell\r\n\r\nSince Open Minis has been taken down from the App Store, the app has now migrated to rootshell. Hopefully Apple won’t be as mean as they were last time\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
+      "versionDescription": "## Brand new siboot\r\n\r\nSiboot now has a SideInstaller-like UI and has almost any feature sideinstaller has. This includes being able to install any app (Sidestore, Livecontainer, Altstore, Madeira or custom .ipas) and use any tool (JIT, Pairing, Certificates, etc.)\r\n\r\n## v2.4.0 changes\r\n\r\n- New “My Apps” tab, where users can view the apps they have side loaded with their account’s free dev cert and refresh them at any time (as long as they were installed by Sideinstaller). This was already available in the tools but adding a tab for it makes it easier for users to be aware of.",
       "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.4.0/SideInstaller.ipa",
       "size": 11989802,
       "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png",
