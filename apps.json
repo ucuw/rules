@@ -842,6 +842,31 @@
       "size": 44070414,
       "iconURL": "https://raw.githubusercontent.com/tfourj/Palladium/main/Palladium/Resources/Assets.xcassets/palladium_dark.imageset/palladium_dark.png",
       "minOSVersion": "17.0"
+    },
+    {
+      "name": "SideKite",
+      "bundleIdentifier": "com.zhosix.sidekite",
+      "developerName": "zhosix",
+      "subtitle": "全能、美观、高效的 iOS 端签名工具",
+      "localizedDescription": "## What's New\r\n\r\nFixed Apple ID sign-in issues and other bug fixes.\r\n\r\n## 更新日志\r\n\r\n修复Apple ID登录问题和其他一些问题",
+      "versions": [
+        {
+          "version": "2.2.2",
+          "date": "2026-11-21",
+          "localizedDescription": "## What's New\r\n\r\nFixed Apple ID sign-in issues and other bug fixes.\r\n\r\n## 更新日志\r\n\r\n修复Apple ID登录问题和其他一些问题",
+          "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.2/SideKite_2.2.2.ipa",
+          "size": 41101914,
+          "buildVersion": "20261121",
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "2.2.2",
+      "versionDate": "2026-11-21T15:19:08Z",
+      "versionDescription": "## What's New\r\n\r\nFixed Apple ID sign-in issues and other bug fixes.\r\n\r\n## 更新日志\r\n\r\n修复Apple ID登录问题和其他一些问题",
+      "downloadURL": "https://github.com/zhosix/sidekite/releases/download/v2.2.2/SideKite_2.2.2.ipa",
+      "size": 41101914,
+      "iconURL": "https://sidekite.zhosix.com/apple-touch-icon.png",
+      "minOSVersion": "17.0"
     }
   ],
   "news": []
