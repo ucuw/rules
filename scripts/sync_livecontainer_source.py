@@ -28,6 +28,7 @@ REPOS = [
     {"repo": "mirazbakis/AltLoad", "icon": "https://raw.githubusercontent.com/mirazbakis/AltLoad/main/docs/assets/logo.png", "subtitle": "在设备上直接安装 AltStore 与 SideStore", "minOS": "17.4"},
     {"repo": "FrizzleM/SideInstaller", "icon": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/main/app-icon.png", "subtitle": "在设备上直接安装 SideStore（iOS 27）", "minOS": "17.4"},
     {"repo": "tfourj/Palladium", "icon": "https://raw.githubusercontent.com/tfourj/Palladium/main/Palladium/Resources/Assets.xcassets/palladium_dark.imageset/palladium_dark.png", "subtitle": "基于 YT-DLP 的 iOS 媒体下载器", "minOS": "17.0"},
+    {"repo": "zhosix/sidekite", "icon": "https://sidekite.zhosix.com/apple-touch-icon.png", "subtitle": "全能、美观、高效的 iOS 端签名工具", "minOS": "17.0"},
 ]
 
 def request(url, binary=False):
